@@ -1,0 +1,23 @@
+{
+  "name": "aries-markets-query",
+  "version": "1.0.0",
+  "description": "Query Aries Markets holdings, deposits, and loans on Aptos",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "query": "node index.js"
+  },
+  "keywords": [
+    "aries",
+    "aries-markets",
+    "aptos",
+    "defi",
+    "lending",
+    "query"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@aries-markets/api": "^0.3.3"
+  }
+}

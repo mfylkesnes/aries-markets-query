@@ -1,0 +1,39 @@
+ARIES MARKETS QUERY TOOL
+========================
+
+A command-line tool for querying Aries Markets holdings on Aptos blockchain.
+
+REPOSITORY STRUCTURE
+--------------------
+.
+├── index.js          Main application script
+├── package.json      Project dependencies and metadata
+├── README.md         Documentation
+└── .gitignore        Git ignore rules
+
+USAGE
+-----
+npm install
+npm start <wallet_address>
+
+FEATURES
+--------
+- Query deposits (collateral positions)
+- Query loans (borrowed amounts)
+- Query farming positions
+- Display risk metrics
+- Show USD values for all positions
+
+REQUIREMENTS
+------------
+- Node.js 14+
+- npm
+
+API
+---
+Uses @aries-markets/api package
+Connects to: api-v2.ariesmarkets.xyz
+
+LICENSE
+-------
+MIT
